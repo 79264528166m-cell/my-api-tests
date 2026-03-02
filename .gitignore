@@ -1,0 +1,43 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+my_env/
+
+# Python кэш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Отчеты
+test_reports/
+*.html
+*.xml
+allure-results/
+allure-report/
+
+# Файлы с секретами
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+*.log
+pytest.log
+
+# Системные файлы
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Установочные файлы
+*.egg-info/
+dist/
+build/

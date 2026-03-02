@@ -1,0 +1,26 @@
+[pytest]
+# Путь к тестам
+testpaths = test_cases
+python_files = test_*.py
+python_classes = Test*
+python_functions = test_*
+
+# Маркеры
+markers =
+    user_tests: Тесты для пользователей
+    post_tests: Тесты для постов
+    positive: Позитивные сценарии
+    negative: Негативные сценарии
+
+# Настройки вывода
+addopts = 
+    -v
+    --tb=short
+    --maxfail=3
+    --strict-markers
+
+# Настройки логирования
+log_cli = true
+log_cli_level = INFO
+log_cli_format = %(asctime)s [%(levelname)s] %(message)s
+log_cli_date_format = %H:%M:%S
